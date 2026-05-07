@@ -1,15 +1,11 @@
 package fr.forty_two.csenelle.ex01;
 
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.chrome.ChromeDriver;
-import org.openqa.selenium.chrome.ChromeOptions;
-
 import java.io.File;
 
 public class Spider {
     private final static String googleBinaryPath = "/var/lib/flatpak/app/com.google.Chrome/x86_64/stable/b5458ee02f149892cbcb0bd3d7309d49cc4641871e160589b7a71a01ecff998a/files/extra/chrome";
 
-    private final WebDriver       driver;
+    private final ;
     private final String    url;
     private final File      img_folder;
     private final boolean   recursive;
@@ -32,14 +28,7 @@ public class Spider {
         else if (!img_folder.isDirectory())
             throw new RuntimeException("Image Folder exists but is not a directory, remove the file or set it as directory");
 
-        ChromeOptions options = new ChromeOptions();
-
-        options.setBinary(googleBinaryPath);
-        driver = new ChromeDriver(options);
     }
 
-    public void tearDown() {
-        driver.quit();
-    }
 
 }
